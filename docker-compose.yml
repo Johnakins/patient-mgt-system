@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: app_db
+      POSTGRES_USER: john
+      POSTGRES_PASSWORD: john
+    volumes:
+      - "C:/Users/User/Desktop/db_volumes:/var/lib/postgresql/data"
+    ports:
+      - "5432:5432"
+    networks:
+      - microservices-net
+
+networks:
+  microservices-net:
+    driver: bridge

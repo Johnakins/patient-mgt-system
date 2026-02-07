@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: patient-service
+  datasource:
+    ##driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/patient
+    username: john
+    password: john
+  jpa:
+    hibernate:
+      ddl-auto: create
+    defer-datasource-initialization: true
+    database: postgresql
+    ##database-platform: org.hibernate.dialect.PostgreSQLDialect
+  sql:
+    init:
+      mode: always
+
+server:
+  port: 4000
+logging:
+  level:
+    root: info
