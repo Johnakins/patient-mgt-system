@@ -3,11 +3,11 @@ services:
     image: postgres
     restart: unless-stopped
     environment:
-      POSTGRES_DB: app_db
+      POSTGRES_DB: patient
       POSTGRES_USER: john
       POSTGRES_PASSWORD: john
     volumes:
-      - "C:/Users/User/Desktop/db_volumes:/var/lib/postgresql/data"
+      - "C:/Users/User/Desktop/db-volumes/patient-service-db:/var/lib/postgresql"
     ports:
       - "5432:5432"
     networks:

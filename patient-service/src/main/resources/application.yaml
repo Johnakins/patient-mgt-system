@@ -3,12 +3,12 @@ spring:
     name: patient-service
   datasource:
     ##driver-class-name: org.postgresql.Driver
-    url: jdbc:postgresql://localhost:5432/patient
+    url: jdbc:postgresql://localhost:5432/patient?sslmode=disable
     username: john
     password: john
   jpa:
     hibernate:
-      ddl-auto: create
+      ddl-auto: update
     defer-datasource-initialization: true
     database: postgresql
     ##database-platform: org.hibernate.dialect.PostgreSQLDialect
