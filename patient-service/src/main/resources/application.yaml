@@ -3,7 +3,8 @@ spring:
     name: patient-service
   datasource:
     ##driver-class-name: org.postgresql.Driver
-    url: jdbc:postgresql://localhost:5432/patient?sslmode=disable
+    #url: jdbc:postgresql://localhost:5432/patient?sslmode=disable
+    url: jdbc:postgresql://postgres:5432/patient
     username: john
     password: john
   jpa:
